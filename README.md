@@ -83,6 +83,7 @@
   - [Create calculation groups](https://learn.microsoft.com/en-us/power-bi/transform-model/calculation-groups)
 
 ## Tools
+* [DAX Lib](https://daxlib.org/) - daxlib.org | Think of DAX Lib as NuGet for DAX: a centralized, open repository of reusable DAX functions and libraries that you can instantly integrate into your Fabric, Power BI, or Analysis Services models.
 * [DAX Formatter](https://www.sqlbi.com/tools/dax-formatter) - DAX Formatter is a free tool by SQLBI that transform raw DAX formulas into clean, beautiful and readable code.
 * [DAX Studio](https://www.sqlbi.com/tools/dax-studio/) - DAX Studio is a tool to write, execute, and analyze DAX queries in Power BI Designer, Power Pivot for Excel, and Analysis Services Tabular.
 * [DAXDebugOutput](https://github.com/pbidax/DAXDebugOutput) - github.com/pbidax
