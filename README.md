@@ -42,6 +42,8 @@
 * [LazyDAX 2.0 (YouTube)](https://www.youtube.com/watch?v=cnPDlJqjBYE)
 ### Wise Owl Tutorials
 * [DAX for Power BI :tv:](https://www.youtube.com/playlist?list=PLNIs-AWhQzclPj5BGcckuyrOVqRD-7rIX) 
+### Goodly
+* [Solve Tough Data Problems Beyond Star Schema 📺 ~20min](https://www.youtube.com/watch?v=6X3rBWb3ONc)
 ### SSMS
 * [Getting Started with the SSAS Tabular Model](https://www.red-gate.com/simple-talk/sql/reporting-services/getting-started-with-the-ssas-tabular-model-/) - Robert ### Sheldon
 * [Using DAX to retrieve tabular data](https://www.red-gate.com/simple-talk/sql/reporting-services/using-dax-to-retrieve-tabular-data) - Robert Sheldon
