@@ -11,6 +11,9 @@
 
 ### DAX query view
 * [Work with DAX query view](https://learn.microsoft.com/en-us/power-bi/transform-model/dax-query-view)
+
+### Microsoft Learn
+* [Create DAX calculations in semantic models](https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/)
   
 ### SQLBI 
 * [DAX Guide](https://dax.guide/) - Marco Russo and Alberto Ferrari
@@ -74,6 +77,8 @@
 
 ## Labs
 * [Create Advanced DAX Calculations in Power BI Desktop](https://microsoftlearning.github.io/PL-300-Microsoft-Power-BI-Data-Analyst/Instructions/Labs/05-create-dax-calculations-in-power-bi-desktop-advanced.html)
+
+  
 -----
 
 ## Articles
