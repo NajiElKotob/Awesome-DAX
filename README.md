@@ -77,6 +77,7 @@
 
 ## Labs
 * [Create Advanced DAX Calculations in Power BI Desktop](https://microsoftlearning.github.io/PL-300-Microsoft-Power-BI-Data-Analyst/Instructions/Labs/05-create-dax-calculations-in-power-bi-desktop-advanced.html)
+* [DAXLens](https://daxlens.qthink.ai/playground) - Free in-browser DAX sandbox, visual Filter Context debugger, and interactive DAX drills (works on Mac & Windows with no Power BI Desktop required).
 
   
 -----
